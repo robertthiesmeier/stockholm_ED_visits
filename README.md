@@ -1,7 +1,7 @@
 # Emergency department visits in Stockholm by age group and sex, 2016-2035
 
 Code to reproduce tables and figures.
-The analysis uses aggregated, publicly available data. All input data are written into `ED_visits_Stockholm.Rmd`.
+The analysis uses aggregated, publicly available data. All input data are written into `all_analysis.Rmd`.
 
 ## Data
 
